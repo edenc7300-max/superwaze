@@ -1,0 +1,45 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+logs/
+*.ndjson
+TestResults/
+
+# Secrets — never commit
+appsettings.Production.json
+*.pfx
+*.key
+
+# Node / Next.js
+node_modules/
+.next/
+frontend/.next/
+frontend/out/
+frontend/node_modules/
+npm-debug.log*
+.pnpm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local secrets & database dumps — never commit (DB backups contain user accounts)
+.env
+.env.local
+db/backups/
+*.dump
+.claude/settings.local.json

@@ -1,0 +1,81 @@
+version: '3.9'
+
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: superwaze
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    # FIX #13: healthcheck so dependent services wait for postgres to be ready
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d superwaze"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.api
+    environment:
+      SUPERWAZE_POSTGRES: "Host=postgres;Port=5432;Database=superwaze;Username=postgres;Password=postgres"
+      SUPERWAZE_JWT_KEY: "CHANGE_ME_SUPER_SECRET_32CHARS_MIN__________"
+      SUPERWAZE_REDIS: "redis:6379"
+      ASPNETCORE_ENVIRONMENT: "Production"
+      App__AllowedOrigins__0: "http://localhost:3000"  # V20: CORS origin for frontend
+    ports:
+      - "5000:8080"
+    depends_on:
+      postgres:
+        # FIX #13: wait for postgres to pass healthcheck before starting API
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8080/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.frontend
+    environment:
+      NEXT_PUBLIC_API_BASE: "http://localhost:5000"
+    ports:
+      - "3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  etl:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.etl
+    environment:
+      SUPERWAZE_DB: "postgresql://postgres:postgres@postgres:5432/superwaze"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    profiles:
+      - etl
+
+volumes:
+  pgdata:

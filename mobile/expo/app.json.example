@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "SuperWaze",
+    "slug": "superwaze",
+    "plugins": [],
+    "ios": {
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We use your location to detect store arrival.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We use background location to detect store arrival and improve queue estimates."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ]
+    }
+  }
+}

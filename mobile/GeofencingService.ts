@@ -1,0 +1,1 @@
+/* See mobile/native_config_snippets.md */

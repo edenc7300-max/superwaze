@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+  <Promotions>
+    <Promotion>
+      <ItemCode>7290000000001</ItemCode>
+      <PromotionDescription>public-zero</PromotionDescription>
+      <RewardType>1</RewardType>
+      <DiscountedPrice>5.00</DiscountedPrice>
+      <ClubId>0</ClubId>
+    </Promotion>
+    <Promotion>
+      <ItemCode>7290000000002</ItemCode>
+      <PromotionDescription>public-empty</PromotionDescription>
+      <RewardType>1</RewardType>
+      <DiscountedPrice>5.00</DiscountedPrice>
+      <ClubId></ClubId>
+    </Promotion>
+    <Promotion>
+      <ItemCode>7290000000003</ItemCode>
+      <PromotionDescription>public-missing</PromotionDescription>
+      <RewardType>1</RewardType>
+      <DiscountedPrice>5.00</DiscountedPrice>
+    </Promotion>
+    <Promotion>
+      <ItemCode>7290000000004</ItemCode>
+      <PromotionDescription>member-only</PromotionDescription>
+      <RewardType>1</RewardType>
+      <DiscountedPrice>5.00</DiscountedPrice>
+      <ClubId>0001</ClubId>
+    </Promotion>
+  </Promotions>
+</Root>

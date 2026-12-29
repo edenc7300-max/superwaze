@@ -1,0 +1,295 @@
+[
+  {
+    "chain_code": "SHUFERSAL",
+    "chain_name": "׳©׳•׳₪׳¨׳¡׳",
+    "transparency_base": "https://prices.shufersal.co.il",
+    "source_type": "cerberus_open",
+    "status": "supported",
+    "importer": "import_shufersal_nationwide.py",
+    "notes": "Open Cerberus feed. Azure Blob CDN with SAS tokens (~30 min validity). 421 stores nationwide. Per-store price files, paginated index. Verified 2026-06-18."
+  },
+  {
+    "chain_code": "YOCHANANOF",
+    "chain_name": "׳™׳•׳—׳ ׳ ׳•׳£",
+    "transparency_base": "https://url.publishedprices.co.il",
+    "source_type": "publishedprices",
+    "status": "supported",
+    "account": "yohananof",
+    "importer": "publishedprices_import.py --chain YOCHANANOF",
+    "notes": "45 stores, ~454K prices imported. Stores feed has sparse city field. Verified 2026-06-19."
+  },
+  {
+    "chain_code": "TIV_TAAM",
+    "chain_name": "׳˜׳™׳‘ ׳˜׳¢׳",
+    "transparency_base": "https://url.publishedprices.co.il",
+    "source_type": "publishedprices",
+    "status": "supported",
+    "account": "TivTaam",
+    "importer": "publishedprices_import.py --chain TIV_TAAM",
+    "notes": "53 stores, ~578K prices imported. Verified 2026-06-19."
+  },
+  {
+    "chain_code": "OSHAR_AD",
+    "chain_name": "׳׳•׳©׳¨ ׳¢׳“",
+    "transparency_base": "https://url.publishedprices.co.il",
+    "source_type": "publishedprices",
+    "status": "supported",
+    "account": "osherad",
+    "importer": "publishedprices_import.py --chain OSHAR_AD",
+    "notes": "23 stores, ~162K prices imported. Verified 2026-06-19."
+  },
+  {
+    "chain_code": "RAMI_LEVY",
+    "chain_name": "׳¨׳׳™ ׳׳•׳™",
+    "transparency_base": "https://url.publishedprices.co.il",
+    "source_type": "publishedprices",
+    "status": "supported",
+    "account": "RamiLevi",
+    "importer": "publishedprices_import.py --chain RAMI_LEVY",
+    "notes": "Official CPFTA PublishedPrices account verified. Discovery on 2026-06-25 found 1348 files, 3 Stores files, and PriceFull/PromoFull for 69 stores. Import requires a valid SUPERWAZE_DB connection string."
+  },
+  {
+    "chain_code": "FRESHMARKET",
+    "chain_name": "׳₪׳¨׳©׳׳¨׳§׳˜",
+    "transparency_base": "https://url.publishedprices.co.il",
+    "source_type": "publishedprices",
+    "status": "partial",
+    "account": "freshmarket",
+    "importer": "publishedprices_import.py --chain FRESHMARKET",
+    "notes": "271 files confirmed reachable. Not yet imported ג€” pending chain row addition (V013 migration). Add chain to store_chains then run importer."
+  },
+  {
+    "chain_code": "KESHEET_TEAMIM",
+    "chain_name": "׳§׳©׳× ׳˜׳¢׳׳™׳",
+    "transparency_base": "https://url.publishedprices.co.il",
+    "source_type": "publishedprices",
+    "status": "partial",
+    "account": "Keshet",
+    "importer": "publishedprices_import.py --chain KESHEET_TEAMIM",
+    "notes": "314 files confirmed reachable. Not yet imported ג€” run importer after applying V013 migration."
+  },
+  {
+    "chain_code": "DOR_ALON",
+    "chain_name": "׳“׳•׳¨ ׳׳׳•׳",
+    "transparency_base": "https://url.publishedprices.co.il",
+    "source_type": "publishedprices",
+    "status": "partial",
+    "account": "doralon",
+    "importer": "publishedprices_import.py --chain DOR_ALON",
+    "notes": "456 files confirmed reachable. Primarily convenience stores. Not yet imported ג€” run importer after V013 migration."
+  },
+  {
+    "chain_code": "STOP_MARKET",
+    "chain_name": "׳¡׳˜׳•׳₪ ׳׳¨׳§׳˜",
+    "transparency_base": "https://url.retail.publishedprices.co.il",
+    "source_type": "publishedprices",
+    "status": "supported",
+    "account": "Stop_Market",
+    "importer": "publishedprices_import.py --chain STOP_MARKET",
+    "notes": "Official CPFTA listing uses the retail PublishedPrices portal. Discovery found Stores plus PriceFull/PromoFull for 11 stores. Import requires a valid SUPERWAZE_DB connection string."
+  },
+  {
+    "chain_code": "SUPER_YUDA",
+    "chain_name": "׳¡׳•׳₪׳¨ ׳™׳•׳“׳”",
+    "transparency_base": "https://publishedprices.co.il",
+    "source_type": "publishedprices",
+    "status": "supported",
+    "account": "yuda_ho",
+    "importer": "publishedprices_import.py --chain SUPER_YUDA",
+    "notes": "Official CPFTA listing uses publishedprices.co.il/file with password. Folder-aware importer discovery found Stores plus PriceFull/PromoFull for 28 stores. Import requires a valid SUPERWAZE_DB connection string."
+  },
+  {
+    "chain_code": "SALAH_DABAH",
+    "chain_name": "Salah Dabah",
+    "transparency_base": "https://url.publishedprices.co.il",
+    "source_type": "publishedprices",
+    "status": "supported",
+    "account": "SalachD",
+    "importer": "publishedprices_import.py --chain SALAH_DABAH",
+    "notes": "Official CPFTA credentials verified. Discovery found Stores plus PriceFull/PromoFull for 6 stores. Import requires a valid SUPERWAZE_DB connection string."
+  },
+  {
+    "chain_code": "YELLOW",
+    "chain_name": "Yellow",
+    "transparency_base": "https://url.publishedprices.co.il",
+    "source_type": "publishedprices",
+    "status": "supported",
+    "account": "Paz_bo",
+    "importer": "publishedprices_import.py --chain YELLOW",
+    "notes": "Official CPFTA credentials verified. Discovery found Stores plus PriceFull/PromoFull for 238 stores. Import requires a valid SUPERWAZE_DB connection string."
+  },
+  {
+    "chain_code": "GOOD_PHARM",
+    "chain_name": "Good Pharm",
+    "transparency_base": "https://goodpharm.binaprojects.com/Main.aspx",
+    "source_type": "binaprojects",
+    "status": "supported",
+    "importer": "binaprojects_import.py --chain GOOD_PHARM",
+    "notes": "Official CPFTA BinaProjects portal verified. Discovery found PriceFull for 82 stores."
+  },
+  {
+    "chain_code": "KING_STORE",
+    "chain_name": "King Store",
+    "transparency_base": "https://kingstore.binaprojects.com/Main.aspx",
+    "source_type": "binaprojects",
+    "status": "supported",
+    "importer": "binaprojects_import.py --chain KING_STORE",
+    "notes": "Official CPFTA BinaProjects portal verified. Discovery found PriceFull for 29 stores."
+  },
+  {
+    "chain_code": "MAAYAN_2000",
+    "chain_name": "Maayan 2000",
+    "transparency_base": "http://maayan2000.binaprojects.com/Main.aspx",
+    "source_type": "binaprojects",
+    "status": "supported",
+    "importer": "binaprojects_import.py --chain MAAYAN_2000",
+    "notes": "Official CPFTA BinaProjects portal verified. Discovery found PriceFull for 38 stores."
+  },
+  {
+    "chain_code": "ZOL_VEBEGADOL",
+    "chain_name": "Zol VeBegadol",
+    "transparency_base": "http://zolvebegadol.binaprojects.com/Main.aspx",
+    "source_type": "binaprojects",
+    "status": "supported",
+    "importer": "binaprojects_import.py --chain ZOL_VEBEGADOL",
+    "notes": "Official CPFTA BinaProjects portal verified. Discovery found PriceFull for 34 stores."
+  },
+  {
+    "chain_code": "SUPER_SAPIR",
+    "chain_name": "Super Sapir",
+    "transparency_base": "http://supersapir.binaprojects.com/Main.aspx",
+    "source_type": "binaprojects",
+    "status": "supported",
+    "importer": "binaprojects_import.py --chain SUPER_SAPIR",
+    "notes": "Official CPFTA BinaProjects portal verified. Discovery found PriceFull for 60 stores."
+  },
+  {
+    "chain_code": "SHUK_HAYIR",
+    "chain_name": "Shuk HaYir",
+    "transparency_base": "http://shuk-hayir.binaprojects.com/Main.aspx",
+    "source_type": "binaprojects",
+    "status": "supported",
+    "importer": "binaprojects_import.py --chain SHUK_HAYIR",
+    "notes": "Official CPFTA BinaProjects portal verified. Discovery found PriceFull for 25 stores."
+  },
+  {
+    "chain_code": "SHEFA_BIRKAT_HASHEM",
+    "chain_name": "Shefa Birkat Hashem",
+    "transparency_base": "http://shefabirkathashem.binaprojects.com/Main.aspx",
+    "source_type": "binaprojects",
+    "status": "supported",
+    "importer": "binaprojects_import.py --chain SHEFA_BIRKAT_HASHEM",
+    "notes": "Official CPFTA BinaProjects portal verified. Discovery found PriceFull for 22 stores."
+  },
+  {
+    "chain_code": "CITY_MARKET_KIRYAT_GAT",
+    "chain_name": "City Market Kiryat Gat",
+    "transparency_base": "https://citymarketkiryatgat.binaprojects.com/Main.aspx",
+    "source_type": "binaprojects",
+    "status": "supported",
+    "importer": "binaprojects_import.py --chain CITY_MARKET_KIRYAT_GAT",
+    "notes": "Official CPFTA BinaProjects portal verified. Discovery found PriceFull for 24 stores."
+  },
+  {
+    "chain_code": "KT_SHIVUK",
+    "chain_name": "KT Shivuk",
+    "transparency_base": "https://ktshivuk.binaprojects.com/Main.aspx",
+    "source_type": "binaprojects",
+    "status": "supported",
+    "importer": "binaprojects_import.py --chain KT_SHIVUK",
+    "notes": "Official CPFTA BinaProjects portal verified. Discovery found PriceFull for 4 stores."
+  },
+  {
+    "chain_code": "SUPER_BAREKET",
+    "chain_name": "Super Bareket",
+    "transparency_base": "http://superbareket.binaprojects.com/Main.aspx",
+    "source_type": "binaprojects",
+    "status": "supported",
+    "importer": "binaprojects_import.py --chain SUPER_BAREKET",
+    "notes": "Official CPFTA BinaProjects portal verified. Discovery found PriceFull for 14 stores."
+  },
+  {
+    "chain_code": "HCOHEN",
+    "chain_name": "H.Cohen",
+    "transparency_base": "https://laibcatalog.co.il/hcohen/index.html",
+    "source_type": "laibcatalog_webforms",
+    "status": "supported",
+    "importer": "laibcatalog_import.py --chain HCOHEN",
+    "notes": "Official CPFTA laibcatalog portal verified. EDI 7290455000004 exposes Stores plus PriceFull files."
+  },
+  {
+    "chain_code": "WOLT",
+    "chain_name": "Wolt",
+    "transparency_base": "https://wm-gateway.wolt.com/isr-prices/public/v1/index.html",
+    "source_type": "direct_links",
+    "status": "supported",
+    "importer": "direct_links_import.py --chain WOLT",
+    "notes": "Official CPFTA Wolt index verified. Latest date page exposes Stores plus PriceFull/PromoFull for 34 stores."
+  },
+  {
+    "chain_code": "VICTORY",
+    "chain_name": "׳•׳™׳§׳˜׳•׳¨׳™",
+    "transparency_base": "http://laibcatalog.co.il",
+    "source_type": "laibcatalog_webforms",
+    "status": "supported",
+    "importer": "laibcatalog_import.py --chain VICTORY",
+    "blocker": "RESOLVED 2026-06-24: official new-format endpoint https://laibcatalog.co.il/victory/index.html exposes JSON at /webapi/api/getfiles?edi=7290696200003 and downloads at /webapi/{edi}/{fileName}.",
+    "laibcatalog_chain_id": "7290696200003"
+  },
+  {
+    "chain_code": "MACHSANEI_HASHUK",
+    "chain_name": "׳׳—׳¡׳ ׳™ ׳”׳©׳•׳§",
+    "transparency_base": "http://laibcatalog.co.il",
+    "source_type": "laibcatalog_webforms",
+    "status": "supported",
+    "importer": "laibcatalog_import.py --chain MACHSANEI_HASHUK",
+    "blocker": "RESOLVED 2026-06-24: official new-format endpoint https://laibcatalog.co.il/mshuk/index.html exposes JSON at /webapi/api/getfiles?edi=7290661400001 and downloads at /webapi/{edi}/{fileName}.",
+    "laibcatalog_chain_id": "7290661400001"
+  },
+  {
+    "chain_code": "CARREFOUR",
+    "chain_name": "׳§׳¨׳₪׳•׳¨",
+    "transparency_base": "https://prices.carrefour.co.il",
+    "source_type": "carrefour_spa",
+    "status": "partial",
+    "importer": "carrefour_import.py --chain CARREFOUR",
+    "blocker": "RESOLVED 2026-06-24: file index is embedded in HTML as const files; download path is /{YYYYMMDD}/{filename}. carrefour_import.py supports endpoint embedded-html. Remaining step: run importer with a valid SUPERWAZE_DB connection string.",
+    "notes": "Carrefour Israel absorbed Mega (2021) and many Yeinot Bitan stores."
+  },
+  {
+    "chain_code": "YENOT_BITAN",
+    "chain_name": "׳™׳™׳ ׳•׳× ׳‘׳™׳×׳",
+    "transparency_base": "https://prices.carrefour.co.il",
+    "source_type": "carrefour_spa",
+    "status": "partial",
+    "importer": "carrefour_import.py --chain CARREFOUR",
+    "blocker": "Consolidated under Carrefour portal. Endpoint discovery resolved 2026-06-24; import requires a valid SUPERWAZE_DB connection string.",
+    "notes": "Yeinot Bitan stores absorbed by Carrefour Israel. May appear as a sub-chain under the same Carrefour portal."
+  },
+  {
+    "chain_code": "HAZI_HINAM",
+    "chain_name": "׳—׳¦׳™ ׳—׳™׳ ׳",
+    "transparency_base": "https://shop.hazi-hinam.co.il/Prices",
+    "source_type": "direct_links",
+    "status": "supported",
+    "importer": "direct_links_import.py --chain HAZI_HINAM",
+    "blocker": "RESOLVED 2026-06-24: direct page exposes Azure Blob links. Discovery found 176 files, including StoresFull plus PriceFull/PromoFull for 13 stores."
+  },
+  {
+    "chain_code": "AMPM",
+    "chain_name": "AM:PM",
+    "transparency_base": "unknown",
+    "source_type": "unknown",
+    "status": "blocked",
+    "blocker": "No transparency endpoint confirmed. AM:PM may be too small to be required under CPFTA or may publish under a parent chain (Paz Group). Next step: check gov.il regulations page from Israeli IP."
+  },
+  {
+    "chain_code": "SUPER_PHARM",
+    "chain_name": "׳¡׳•׳₪׳¨-׳₪׳׳¨׳",
+    "transparency_base": "https://prices.super-pharm.co.il/",
+    "source_type": "direct_links",
+    "status": "supported",
+    "importer": "direct_links_import.py --chain SUPER_PHARM",
+    "blocker": "RESOLVED 2026-06-24: paginated direct page exposes Stores plus PriceFull/PromoFull links. Discovery found 2308 files and 308 PriceFull stores."
+  }
+]

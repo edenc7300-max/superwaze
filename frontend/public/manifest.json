@@ -1,0 +1,12 @@
+{
+  "name": "SuperWaze — קניות חכמות",
+  "short_name": "SuperWaze",
+  "description": "השוואת מחירים וזמני תור בסופרמרקטים",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080f1e",
+  "theme_color": "#080f1e",
+  "dir": "rtl",
+  "lang": "he",
+  "icons": []
+}

@@ -1,0 +1,30 @@
+# Source control
+.git/
+.gitignore
+
+# Build artifacts
+**/bin/
+**/obj/
+**/.next/
+**/node_modules/
+**/out/
+
+# Logs and secrets
+logs/
+*.ndjson
+appsettings.Production.json
+*.pfx
+*.key
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/venv/
+
+# Tests
+**/TestResults/
+
+# Dev tooling
+.vs/
+**/*.user
